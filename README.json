@@ -15,7 +15,7 @@
             "id": 258241802,
             "language": "R",
             "license": "EUPL-1.2",
-            "last_commit": "2025-09-15T12:40:49Z",
+            "last_commit": "2026-11-28T19:23:07Z",
             "open_issues": 28,
             "owner": "spyrales",
             "repo": "gouvdown",
@@ -585,7 +585,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:58:28.428Z",
+    "last_updated": "2026-11-29T01:41:33.370Z",
     "original_repository_info": {
       "archived": false,
       "description": "Liste de ressources R utiles pour les Français",
