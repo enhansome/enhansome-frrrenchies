@@ -8,7 +8,7 @@ N'hésitez pas à contribuer !
 
 ## :package: Packages :package:
 
-* [gouvdown](https://github.com/spyrales/gouvdown) ⭐ 56 | 🐛 28 | 🌐 R | 📅 2026-11-28 par @RLesur, @tvroylandt, @MaelTheuliere, implémentation de la marque Etat pour ggplot et Rmarkdown.
+* [gouvdown](https://github.com/spyrales/gouvdown) ⭐ 56 | 🐛 25 | 🌐 R | 📅 2026-11-30 par @RLesur, @tvroylandt, @MaelTheuliere, implémentation de la marque Etat pour ggplot et Rmarkdown.
 * [COGugaison](https://github.com/antuki/COGugaison) ⭐ 48 | 🐛 2 | 🌐 HTML | 📅 2025-07-06 par @antuki : package utile à la gestion des codes officiels géographiques (COG) dans les tables de données pour utiliser des données géographiques en historique
 * [CARTElette](https://github.com/antuki/CARTElette) ⭐ 31 | 🐛 3 | 🌐 R | 📅 2024-07-03 par @antuki : création de couches cartographiques à partir du code officiel géographique (COG) et des couches IGN
 * [banR](https://github.com/joelgombin/banR) ⭐ 29 | 🐛 4 | 🌐 HTML | 📅 2025-11-28 par @joelgombin et @pachevalier : géocoder des données avec la base adresse nationale
@@ -16,7 +16,7 @@ N'hésitez pas à contribuer !
 * [proustr](https://github.com/ColinFay/proustr) ⭐ 24 | 🐛 10 | 🌐 R | 📅 2026-09-03 par @ColinFay :  outils pour le traitement du langage en français, et corpus de textes de Proust.
 * [fodr](https://github.com/Tutuchan/fodr) ⭐ 23 | 🐛 3 | 🌐 R | 📅 2019-06-27 par @Tutuchan : un client pour accéder à l'API d'opendatasoft et récupérer les données de différents portails open data français
 * [prenoms](https://github.com/ThinkR-open/prenoms) ⭐ 23 | 🐛 1 | 🌐 R | 📅 2023-09-12 par @ThinkR-open : les [données des prénoms](https://www.data.gouv.fr/fr/datasets/fichier-des-prenoms-edition-2016/) dans un package R
-* [BARIS](https://github.com/feddelegrand7/BARIS) ⭐ 22 | 🐛 1 | 🌐 R | 📅 2023-03-29 par @feddelegrand7 : accéder directement aux données de data‧gouv.fr depuis R
+* [BARIS](https://github.com/feddelegrand7/BARIS) ⚠️ Archived par @feddelegrand7 : accéder directement aux données de data‧gouv.fr depuis R
 * [pmeasyr](https://github.com/IM-APHP/pmeasyr) ⭐ 22 | 🐛 6 | 🌐 R | 📅 2026-11-25 par  @GuillaumePressiat : lire les données du PMSI dans R
 * [inseeLocalData](https://github.com/InseeFrLab/inseeLocalData) ⭐ 16 | 🐛 6 | 🌐 R | 📅 2026-02-20 : client R pour l'[API Données Locales](https://api.insee.fr/catalogue/site/themes/wso2/subthemes/insee/pages/item-info.jag?name=DonneesLocales\&version=V0.1\&provider=insee) de l'Insee.
 * [nomensland](https://github.com/GuillaumePressiat/nomensland) ⭐ 13 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-04-12 par @GuillaumePressiat : nomenclatures et classifications pour le [PMSI](https://fr.wikipedia.org/wiki/Programme_de_m%C3%A9dicalisation_des_syst%C3%A8mes_d%27information)
@@ -147,4 +147,4 @@ Autres ressources pédagogiques :
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._

@@ -15,8 +15,8 @@
             "id": 258241802,
             "language": "R",
             "license": "EUPL-1.2",
-            "last_commit": "2026-11-28T19:23:07Z",
-            "open_issues": 28,
+            "last_commit": "2026-11-30T11:09:45Z",
+            "open_issues": 25,
             "owner": "spyrales",
             "repo": "gouvdown",
             "stars": 56,
@@ -193,7 +193,7 @@
           "description": "par @feddelegrand7 : accéder directement aux données de data‧gouv.fr depuis R",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "Use the French Open Data Portal API features from R ",
             "homepage": null,
             "id": 236185652,
@@ -585,7 +585,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:15:25.170Z",
+    "last_updated": "2026-12-01T09:36:18.735Z",
     "original_repository_info": {
       "archived": false,
       "description": "Liste de ressources R utiles pour les Français",
