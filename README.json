@@ -19,7 +19,7 @@
             "open_issues": 25,
             "owner": "spyrales",
             "repo": "gouvdown",
-            "stars": 56,
+            "stars": 57,
             "topics": [
               "dsfr",
               "ggplot2-theme",
@@ -176,7 +176,7 @@
             "language": "R",
             "license": "NOASSERTION",
             "last_commit": "2023-09-12T08:52:30Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "ThinkR-open",
             "repo": "prenoms",
             "stars": 23,
@@ -251,7 +251,7 @@
           "description": "client R pour l'API Données Locales de l'Insee.",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "An R client for the local data Insee's API available at https://api.insee.fr",
             "homepage": null,
             "id": 320851117,
@@ -585,7 +585,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:36:18.735Z",
+    "last_updated": "2026-12-02T16:26:24.422Z",
     "original_repository_info": {
       "archived": false,
       "description": "Liste de ressources R utiles pour les Français",
@@ -597,7 +597,7 @@
       "open_issues": 5,
       "owner": "frrrenchies",
       "repo": "frrrenchies",
-      "stars": 139,
+      "stars": 140,
       "topics": [
         "awesome",
         "awesome-list",
