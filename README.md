@@ -8,10 +8,10 @@ N'hésitez pas à contribuer !
 
 ## :package: Packages :package:
 
-* [gouvdown](https://github.com/spyrales/gouvdown) ⭐ 57 | 🐛 25 | 🌐 R | 📅 2026-11-30 par @RLesur, @tvroylandt, @MaelTheuliere, implémentation de la marque Etat pour ggplot et Rmarkdown.
-* [COGugaison](https://github.com/antuki/COGugaison) ⭐ 48 | 🐛 2 | 🌐 HTML | 📅 2025-07-06 par @antuki : package utile à la gestion des codes officiels géographiques (COG) dans les tables de données pour utiliser des données géographiques en historique
+* [gouvdown](https://github.com/spyrales/gouvdown) ⭐ 57 | 🐛 25 | 🌐 R | 📅 2026-12-08 par @RLesur, @tvroylandt, @MaelTheuliere, implémentation de la marque Etat pour ggplot et Rmarkdown.
+* [COGugaison](https://github.com/antuki/COGugaison) ⭐ 47 | 🐛 2 | 🌐 HTML | 📅 2025-07-06 par @antuki : package utile à la gestion des codes officiels géographiques (COG) dans les tables de données pour utiliser des données géographiques en historique
 * [CARTElette](https://github.com/antuki/CARTElette) ⭐ 31 | 🐛 3 | 🌐 R | 📅 2024-07-03 par @antuki : création de couches cartographiques à partir du code officiel géographique (COG) et des couches IGN
-* [banR](https://github.com/joelgombin/banR) ⭐ 29 | 🐛 4 | 🌐 HTML | 📅 2025-11-28 par @joelgombin et @pachevalier : géocoder des données avec la base adresse nationale
+* [banR](https://github.com/joelgombin/banR) ⭐ 29 | 🐛 4 | 🌐 HTML | 📅 2026-12-29 par @joelgombin et @pachevalier : géocoder des données avec la base adresse nationale
 * [COGiter](https://github.com/MaelTheuliere/COGiter) ⭐ 24 | 🐛 10 | 🌐 R | 📅 2026-04-27 par @MaelTheuliere : Fonctions, données et fonds de carte pour gérer les données au territoire
 * [proustr](https://github.com/ColinFay/proustr) ⭐ 24 | 🐛 10 | 🌐 R | 📅 2026-09-03 par @ColinFay :  outils pour le traitement du langage en français, et corpus de textes de Proust.
 * [fodr](https://github.com/Tutuchan/fodr) ⭐ 23 | 🐛 3 | 🌐 R | 📅 2019-06-27 par @Tutuchan : un client pour accéder à l'API d'opendatasoft et récupérer les données de différents portails open data français
@@ -79,7 +79,7 @@ Autres ressources pédagogiques :
 
 * [Le text-mining expliqué à ma grand mère](https://github.com/ColinFay/conf/blob/master/2017-11-breizh-data-club/fay_colin_tm_explique_grand_mere.pdf) ⭐ 48 | 🐛 1 | 🌐 R | 📅 2018-07-14 - @ColinFay, Meetup du Breizh Data Club
 * [Les API, un enfeR ?](https://github.com/ColinFay/conf/blob/master/2017-06-Anglet/api_enfer_colin_fay_thinkr.pdf) ⭐ 48 | 🐛 1 | 🌐 R | 📅 2018-07-14 - @ColinFay, Rencontres R 2017
-* [Les SIG et la cartographie avec R - Rencontres R (FR)](https://github.com/statnmap/prez/blob/master/2018-07-06_RR2018_Statnmap.pdf) ⭐ 21 | 🐛 0 | 📅 2024-01-25 - @statnmap, Rencontres R 2018, Rennes
+* [Les SIG et la cartographie avec R - Rencontres R (FR)](https://github.com/statnmap/prez/blob/master/2018-07-06_RR2018_Statnmap.pdf) ⭐ 20 | 🐛 0 | 📅 2024-01-25 - @statnmap, Rencontres R 2018, Rennes
 * [Données géographiques et cartographie sous R](https://antuki.github.io/slides/180306_RLadies_COGugaison_carto.html) - @antuki, Meet-Up RLadies Paris, mars 2018
 * [Cartographie avec R](http://wukan.ums-riate.fr/r2016/) - Thimothee Giraud @rCarto, [Rencontres R 2016, Toulouse, juin 2016](https://r2016-toulouse.sciencesconf.org/resource/page/id/12), un tutoriel pour s'initier à la carto dans R
 
@@ -147,4 +147,4 @@ Autres ressources pédagogiques :
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
